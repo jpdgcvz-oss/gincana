@@ -1,0 +1,6 @@
+{
+  "name": "Placar de Gincana Escolar",
+  "description": "Sistema completo para gerenciar gincanas escolares e jogos de perguntas e respostas com controle de 4 equipes, cronômetro, histórico de repasses, pontos de comportamento e salvamento automático.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
